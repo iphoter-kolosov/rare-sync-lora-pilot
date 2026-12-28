@@ -1,0 +1,113 @@
+[      0s] device=cuda NVIDIA L4 torch=2.5.1+cu124 dry=False
+[      4s] data {'url': 'https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/80pair.zip', 'train_file': 'wdcproducts80cc20rnd000un_train_large.json.gz', 'test_file': 'wdcproducts80cc20rnd000un_gs.json.gz', 'train_n': 6000, 'train_pos': 3000, 'test_n': 4500, 'test_pos': 500, 'balanced_test_n': 1000, 'train_pairs_removed_as_test_or_dup': 0, 'train_test_pair_overlap': 0, 'train_test_offer_text_overlap': 0, 'test_offers': 1000}
+[     12s] tokens median=187 p99=307 max=320
+[     19s] lora modules=168 lora_params=8798208 full_params=494032768
+[     19s] run E_zero_shot seed=0
+[     58s] done E_zero_shot seed=0 train_s=0 full={'acc': 0.8864444444444445, 'f1': 0.02666666666666667, 'precision': 0.28, 'recall': 0.014, 'auc': 0.6522395, 'pred_yes_share': 0.005555555555555556} balanced={'acc': 0.505, 'f1': 0.0275049115913556, 'precision': 0.7777777777777778, 'recall': 0.014, 'auc': 0.65321, 'pred_yes_share': 0.009}
+[     58s] run A_single seed=0
+[    141s]   step 400/3200 loss=0.3108
+[    225s]   step 800/3200 loss=0.2436
+[    307s]   step 1200/3200 loss=0.1865
+[    391s]   step 1600/3200 loss=0.1292
+[    474s]   step 2000/3200 loss=0.1791
+[    559s]   step 2400/3200 loss=0.1067
+[    643s]   step 2800/3200 loss=0.1521
+[    727s]   step 3200/3200 loss=0.1131
+[    768s] done A_single seed=0 train_s=669 full={'acc': 0.9011111111111111, 'f1': 0.6730345334313005, 'precision': 0.5319396051103368, 'recall': 0.916, 'auc': 0.96840775, 'pred_yes_share': 0.19133333333333333} balanced={'acc': 0.909, 'f1': 0.9096325719960278, 'precision': 0.903353057199211, 'recall': 0.916, 'auc': 0.968614, 'pred_yes_share': 0.507}
+[    768s] run B_K4_H50 seed=0
+[    810s]   round 1/16 present=4 mean_local_loss=0.7049
+[    853s]   round 2/16 present=4 mean_local_loss=0.4018
+[    896s]   round 3/16 present=4 mean_local_loss=0.3466
+[    938s]   round 4/16 present=4 mean_local_loss=0.2820
+[    980s]   round 5/16 present=4 mean_local_loss=0.2262
+[   1023s]   round 6/16 present=4 mean_local_loss=0.2162
+[   1065s]   round 7/16 present=4 mean_local_loss=0.4943
+[   1108s]   round 8/16 present=4 mean_local_loss=0.3958
+[   1150s]   round 9/16 present=4 mean_local_loss=0.2941
+[   1193s]   round 10/16 present=4 mean_local_loss=0.2523
+[   1235s]   round 11/16 present=4 mean_local_loss=0.2743
+[   1278s]   round 12/16 present=4 mean_local_loss=0.2093
+[   1320s]   round 13/16 present=4 mean_local_loss=0.2023
+[   1363s]   round 14/16 present=4 mean_local_loss=0.2097
+[   1405s]   round 15/16 present=4 mean_local_loss=0.2021
+[   1447s]   round 16/16 present=4 mean_local_loss=0.1343
+[   1488s] done B_K4_H50 seed=0 train_s=679 full={'acc': 0.888, 'f1': 0.6347826086956522, 'precision': 0.49772727272727274, 'recall': 0.876, 'auc': 0.95262325, 'pred_yes_share': 0.19555555555555557} balanced={'acc': 0.891, 'f1': 0.8893401015228426, 'precision': 0.9030927835051547, 'recall': 0.876, 'auc': 0.95703, 'pred_yes_share': 0.485}
+[   1488s] run C_K4_H200 seed=0
+[   1660s]   round 1/4 present=4 mean_local_loss=0.4658
+[   1829s]   round 2/4 present=4 mean_local_loss=0.2677
+[   1999s]   round 3/4 present=4 mean_local_loss=0.1727
+[   2168s]   round 4/4 present=4 mean_local_loss=0.1108
+[   2209s] done C_K4_H200 seed=0 train_s=680 full={'acc': 0.9371111111111111, 'f1': 0.754978354978355, 'precision': 0.665648854961832, 'recall': 0.872, 'auc': 0.9709035, 'pred_yes_share': 0.14555555555555555} balanced={'acc': 0.916, 'f1': 0.9121338912133892, 'precision': 0.956140350877193, 'recall': 0.872, 'auc': 0.976238, 'pred_yes_share': 0.456}
+[   2209s] run D_K4_H50_dropout seed=0
+[   2209s]   dropped worker=2 rounds=[1, 3, 4, 7, 8, 10, 13, 14]
+[   2251s]   round 1/16 present=4 mean_local_loss=0.7049
+[   2283s]   round 2/16 present=3 mean_local_loss=0.3935
+[   2325s]   round 3/16 present=4 mean_local_loss=0.3345
+[   2356s]   round 4/16 present=3 mean_local_loss=0.2277
+[   2388s]   round 5/16 present=3 mean_local_loss=0.2427
+[   2431s]   round 6/16 present=4 mean_local_loss=0.2137
+[   2473s]   round 7/16 present=4 mean_local_loss=0.2633
+[   2504s]   round 8/16 present=3 mean_local_loss=0.2541
+[   2536s]   round 9/16 present=3 mean_local_loss=0.4771
+[   2578s]   round 10/16 present=4 mean_local_loss=0.3323
+[   2610s]   round 11/16 present=3 mean_local_loss=0.2900
+[   2651s]   round 12/16 present=4 mean_local_loss=0.3079
+[   2692s]   round 13/16 present=4 mean_local_loss=0.2754
+[   2724s]   round 14/16 present=3 mean_local_loss=0.2424
+[   2756s]   round 15/16 present=3 mean_local_loss=0.2353
+[   2798s]   round 16/16 present=4 mean_local_loss=0.2050
+[   2839s] done D_K4_H50_dropout seed=0 train_s=589 full={'acc': 0.9168888888888889, 'f1': 0.6888519134775375, 'precision': 0.5897435897435898, 'recall': 0.828, 'auc': 0.94321425, 'pred_yes_share': 0.156} balanced={'acc': 0.877, 'f1': 0.8706624605678234, 'precision': 0.917960088691796, 'recall': 0.828, 'auc': 0.946862, 'pred_yes_share': 0.451}
+[   2839s] run A_single seed=1
+[   2923s]   step 400/3200 loss=0.3010
+[   3006s]   step 800/3200 loss=0.2635
+[   3088s]   step 1200/3200 loss=0.1598
+[   3171s]   step 1600/3200 loss=0.1556
+[   3254s]   step 2000/3200 loss=0.1440
+[   3337s]   step 2400/3200 loss=0.1374
+[   3420s]   step 2800/3200 loss=0.1014
+[   3503s]   step 3200/3200 loss=0.1116
+[   3544s] done A_single seed=1 train_s=664 full={'acc': 0.8871111111111111, 'f1': 0.6427566807313643, 'precision': 0.4956616052060738, 'recall': 0.914, 'auc': 0.96252875, 'pred_yes_share': 0.2048888888888889} balanced={'acc': 0.909, 'f1': 0.909452736318408, 'precision': 0.904950495049505, 'recall': 0.914, 'auc': 0.965728, 'pred_yes_share': 0.505}
+[   3544s] run B_K4_H50 seed=1
+[   3586s]   round 1/16 present=4 mean_local_loss=0.8236
+[   3628s]   round 2/16 present=4 mean_local_loss=0.5065
+[   3670s]   round 3/16 present=4 mean_local_loss=0.4746
+[   3712s]   round 4/16 present=4 mean_local_loss=0.4430
+[   3755s]   round 5/16 present=4 mean_local_loss=0.3807
+[   3798s]   round 6/16 present=4 mean_local_loss=0.3801
+[   3840s]   round 7/16 present=4 mean_local_loss=0.2795
+[   3883s]   round 8/16 present=4 mean_local_loss=0.2272
+[   3926s]   round 9/16 present=4 mean_local_loss=0.2263
+[   3968s]   round 10/16 present=4 mean_local_loss=0.2801
+[   4010s]   round 11/16 present=4 mean_local_loss=0.2367
+[   4052s]   round 12/16 present=4 mean_local_loss=0.1712
+[   4094s]   round 13/16 present=4 mean_local_loss=0.1671
+[   4136s]   round 14/16 present=4 mean_local_loss=0.1836
+[   4178s]   round 15/16 present=4 mean_local_loss=0.2291
+[   4222s]   round 16/16 present=4 mean_local_loss=0.1154
+[   4262s] done B_K4_H50 seed=1 train_s=678 full={'acc': 0.9055555555555556, 'f1': 0.6723207401696222, 'precision': 0.5470514429109159, 'recall': 0.872, 'auc': 0.95572875, 'pred_yes_share': 0.1771111111111111} balanced={'acc': 0.895, 'f1': 0.8925281473899693, 'precision': 0.9140461215932913, 'recall': 0.872, 'auc': 0.957326, 'pred_yes_share': 0.477}
+[   4262s] run C_K4_H200 seed=1
+[   4430s]   round 1/4 present=4 mean_local_loss=0.4875
+[   4597s]   round 2/4 present=4 mean_local_loss=0.2454
+[   4763s]   round 3/4 present=4 mean_local_loss=0.1851
+[   4930s]   round 4/4 present=4 mean_local_loss=0.1104
+[   4971s] done C_K4_H200 seed=1 train_s=668 full={'acc': 0.9333333333333333, 'f1': 0.7368421052631579, 'precision': 0.65625, 'recall': 0.84, 'auc': 0.969724, 'pred_yes_share': 0.14222222222222222} balanced={'acc': 0.896, 'f1': 0.8898305084745762, 'precision': 0.9459459459459459, 'recall': 0.84, 'auc': 0.970814, 'pred_yes_share': 0.444}
+[   4971s] run D_K4_H50_dropout seed=1
+[   4971s]   dropped worker=1 rounds=[0, 2, 3, 4, 6, 10, 11, 14]
+[   5003s]   round 1/16 present=3 mean_local_loss=0.7921
+[   5046s]   round 2/16 present=4 mean_local_loss=0.4289
+[   5077s]   round 3/16 present=3 mean_local_loss=0.3714
+[   5109s]   round 4/16 present=3 mean_local_loss=0.2904
+[   5140s]   round 5/16 present=3 mean_local_loss=0.2213
+[   5182s]   round 6/16 present=4 mean_local_loss=0.2849
+[   5213s]   round 7/16 present=3 mean_local_loss=0.1855
+[   5255s]   round 8/16 present=4 mean_local_loss=0.1811
+[   5297s]   round 9/16 present=4 mean_local_loss=0.1957
+[   5339s]   round 10/16 present=4 mean_local_loss=0.1541
+[   5370s]   round 11/16 present=3 mean_local_loss=0.2099
+[   5401s]   round 12/16 present=3 mean_local_loss=0.1516
+[   5443s]   round 13/16 present=4 mean_local_loss=0.1480
+[   5484s]   round 14/16 present=4 mean_local_loss=0.1629
+[   5515s]   round 15/16 present=3 mean_local_loss=0.1945
+[   5557s]   round 16/16 present=4 mean_local_loss=0.1417
+[   5598s] done D_K4_H50_dropout seed=1 train_s=586 full={'acc': 0.9184444444444444, 'f1': 0.694421315570358, 'precision': 0.5948644793152639, 'recall': 0.834, 'auc': 0.961602, 'pred_yes_share': 0.15577777777777777} balanced={'acc': 0.881, 'f1': 0.8751311647429171, 'precision': 0.9205298013245033, 'recall': 0.834, 'auc': 0.961692, 'pred_yes_share': 0.453}
+[   5598s] ALL DONE
